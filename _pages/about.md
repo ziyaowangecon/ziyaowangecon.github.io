@@ -20,7 +20,7 @@ redirect_from:
 <div class="justify" markdown="1">
 
 ## About Me
-I am a PhD candidate in Economics at [Northeastern University](https://cssh.northeastern.edu/economics/). I am on the 2026–27 Job Market.
+I am a PhD candidate in Economics at Northeastern University. I am on the 2026–27 Job Market.
 
 My research spans **Empirical Industrial Organization** and **Development Economics**, with a special focus on *Firm Productivity*, *Market Power*, *Antitrust*, and *Economics of AI*.
 
