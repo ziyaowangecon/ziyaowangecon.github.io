@@ -142,7 +142,7 @@ author_profile: true
 <details>
   <summary class="toggle-summary">Abstract</summary>
   <div class="abstract">
-    I estimate firm-level capital-, labor-, and material-augmenting productivity for Chinese manufacturing, 1998–2008, and the effect of state-owned enterprise (SOE) privatization on each. Results show technological change is strongly biased toward capital and labor. Private firms operate above SOEs on capital and labor, but below on materials. Privatization raises labor-augmenting productivity right after the transition, a front-loaded gain that fades on the full panel but persists among 1998 incumbents. It leaves capital-augmenting productivity no higher and modestly lowers materials. The SOE sector’s catch-up runs through restructuring of the plants the state kept, with exit of overstaffed plants adding to the labor gain.
+    I estimate firm-level capital-, labor-, and material-augmenting productivity for Chinese manufacturing, 1998–2008, and the effect of state-owned enterprise (SOE) privatization on each. Technological change is strongly biased toward capital and labor. SOEs operate below private firms on capital and labor but above them on materials. Privatization raises labor-augmenting productivity right after the transition, a gain that fades on the full panel but persists among 1998 incumbents. It yields no lasting capital-augmenting gain and modestly lowers material-augmenting productivity. The SOE sector’s catch-up with private firms comes mostly from the plants the state kept and, for labor, from the exit of the least productive plants.
   </div>
 </details>
 
